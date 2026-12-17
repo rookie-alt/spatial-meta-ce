@@ -1,7 +1,7 @@
 {
-  "recorded_at": "2026-12-17T05:00:00+08:00",
-  "purpose": "Final source-only and target-evaluation evidence index for k0-balanced-meta.",
-  "manifest_file": "manifest.json",
+  "recorded_at": "2026-12-17T12:00:00+08:00",
+  "purpose": "Final source-selection, target-evaluation, and GitHub archive evidence index for k0-balanced-meta.",
+  "manifest_file": "scripts/k0_balanced_meta_20261216/manifest.json",
   "manifest_sha256": "f5899412cfb4933bff8580beccef9df99f70904f5e6fff3e02f526acf48e843a",
   "selected_config_sha256": "3ff49c99520eefeedf1717feb20f57f68a22a61b019c8997f1cad0c2ec6a8b4f",
   "source_selection_seal_sha256": "a43bba2c92d1185d7a8ca460a215a8acd4540f985ff2f78380eebfe1299d3050",
@@ -31,16 +31,25 @@
     "P2-derived training provenance remains a documented limitation.",
     "All target databases were observed historically, so this is an exploratory frozen-endpoint evaluation, not a blind confirmation."
   ],
-  "evidence_directory": "evidence/",
-  "evidence_files_sha256_file": "evidence/evidence-files.sha256",
-  "evidence_file_count": 22,
-  "report_file": "report.md",
-  "report_sha256": "eb3f1a6af2324a70415ece846e401a6eef7512d8c13685e52444e6bfca19846e",
+  "evidence_directory": "实验文档/results/k0-balanced-meta-20261217/",
+  "legacy_evidence_snapshot_sha256_file": "实验文档/results/k0-balanced-meta-20261217/evidence-files.sha256.legacy-pointer.json",
+  "legacy_evidence_snapshot_sha256": "0887dee392fc1345dc3d35b92779b0d64c29290f1c9ca23b1f900efcc1d9fc4a",
+  "legacy_server_evidence_file_count": 22,
+  "git_archive_files_sha256_file": "实验文档/results/k0-balanced-meta-20261217/git-archive-files.sha256",
+  "git_archive_files_sha256": "226abe2f492605d5d507e8beffd2c3c49bde375caca6cc284b051a6809577b22",
+  "git_archive_file_count": 18,
+  "git_archive_inventory_scope": "17 attached Git evidence artifacts plus the published server test log; excludes README, final index, and this checksum inventory.",
+  "report_file": "实验文档/129-K0元训练改进实验报告.md",
+  "report_sha256": "a60ff9bd57d760e04752d8dfd788ef098436bc034f73b15b872105838280e6f4",
+  "protocol_file": "scripts/k0_balanced_meta_20261216/protocol.md",
   "protocol_sha256": "39a85a7ad3486dd4dc287348dc6170ce248e716375cf726aa8dbdb5e5904d842",
   "complete_server_test_suite": {
     "command": "python -B -m unittest discover -s /home/liushuaixi/weilin/k0-balanced-meta-20261216 -p test_*.py -v",
     "tests": 30,
     "status": "passed",
     "duration_seconds": 151.671
-  }
+  },
+  "server_test_log": "scripts/k0_balanced_meta_20261216/server-tests.txt",
+  "server_test_log_sha256": "5d82e06b8aa3fa5895a29981a985e8b1397e85f48d0d1a316e9577bbad19c00e",
+  "server_test_log_bytes": 4375
 }
