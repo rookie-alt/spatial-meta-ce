@@ -1,6 +1,6 @@
 # K0 Balanced Meta Experiment Code Archive
 
-This directory stores the code, tests, manifest, and execution protocol for the K0 balanced-meta experiment. It is **not a standalone training package**. Training and evaluation depend on external frozen task inventories, features, checkpoints, and protocol specifications kept on the experiment server.
+This directory stores the code, tests, manifest, execution protocol, and complete server test log for the K0 balanced-meta experiment. It is **not a standalone training package**. Training and evaluation depend on external frozen task inventories, features, checkpoints, and protocol specifications kept on the experiment server.
 
 ## Frozen procedure
 
@@ -12,9 +12,10 @@ This directory stores the code, tests, manifest, and execution protocol for the 
 
 ## Report and evidence
 
-- Final results and comparison to PRICE are in the [K0 meta-training results](../../实验文档/129-K0元训练改进实验结果.md).
+- Final results and comparison to PRICE are in the [K0 meta-training report](../../实验文档/129-K0元训练改进实验报告.md).
 - Frozen training and evaluation protocol is in [protocol.md](protocol.md).
-- Source selection, target audit, execution receipts, recovery records, and SHA256 inventory are archived at [精简结果与审计证据](../../实验文档/results/k0-balanced-meta-20261217/).
+- Source selection, target audit, execution receipts, recovery records, and archive indexes are in [精简结果与审计证据](../../实验文档/results/k0-balanced-meta-20261217/).
+- The full server68 test output is archived as [server-tests.txt](server-tests.txt). It records 30 passing tests and a duration of 151.671 seconds.
 - Large target plan, full per-query prediction CSVs, checkpoints, feature caches, and PRICE prediction CSVs remain in the local/server evidence directory and are intentionally omitted from Git.
 
 ## Validation and limits
