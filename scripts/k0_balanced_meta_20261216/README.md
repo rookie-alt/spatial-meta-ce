@@ -12,10 +12,10 @@ This directory stores the code, tests, manifest, and execution protocol for the 
 
 ## Report and evidence
 
-- Final results and comparison to PRICE are in [K0 meta-training results](../../../实验文档/129-K0元训练改进实验结果.md).
+- Final results and comparison to PRICE are in the [K0 meta-training results](../../实验文档/129-K0元训练改进实验结果.md).
 - Frozen training and evaluation protocol is in [protocol.md](protocol.md).
-- Source selection, target audit, execution receipts, recovery records, and SHA256 inventory are archived at [精简结果与审计证据](../../../实验文档/results/k0-balanced-meta-20261217/).
-- Large target plan, full per-query prediction CSVs, checkpoints, feature caches, and the PRICE prediction CSVs remain in the local/server evidence directory and are intentionally omitted from Git.
+- Source selection, target audit, execution receipts, recovery records, and SHA256 inventory are archived at [精简结果与审计证据](../../实验文档/results/k0-balanced-meta-20261217/).
+- Large target plan, full per-query prediction CSVs, checkpoints, feature caches, and PRICE prediction CSVs remain in the local/server evidence directory and are intentionally omitted from Git.
 
 ## Validation and limits
 
