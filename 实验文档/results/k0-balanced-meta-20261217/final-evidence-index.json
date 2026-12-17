@@ -1,0 +1,46 @@
+{
+  "recorded_at": "2026-12-17T05:00:00+08:00",
+  "purpose": "Final source-only and target-evaluation evidence index for k0-balanced-meta.",
+  "manifest_file": "manifest.json",
+  "manifest_sha256": "f5899412cfb4933bff8580beccef9df99f70904f5e6fff3e02f526acf48e843a",
+  "selected_config_sha256": "3ff49c99520eefeedf1717feb20f57f68a22a61b019c8997f1cad0c2ec6a8b4f",
+  "source_selection_seal_sha256": "a43bba2c92d1185d7a8ca460a215a8acd4540f985ff2f78380eebfe1299d3050",
+  "aggregate_training_receipt_sha256": "905f9e4aac95f2a1dac282d9441a0b4b77b5403d2afc5911b14e95811f7bc92a",
+  "parallel_batch_exit": "0",
+  "target_plan_sha256": "2d68c0a2d86a86d58d528d47febd816df9e76f828faf63b774f7ab650640ac1d",
+  "target_audit_sha256": "f93b64b64e659282cfb5489ce62c75930ced22d670d7d3e33ca5bfb751565260",
+  "target_eval_exit": "0",
+  "audit_exit": "0",
+  "training_runs": 15,
+  "training_checkpoints": 45,
+  "source_prediction_archives": 45,
+  "independently_recomputed_source_candidates": 45,
+  "independently_recomputed_target_metric_cells": 60,
+  "local_scheduler_regression_tests": 15,
+  "target_databases_read_after_selection_freeze": [
+    "imdb",
+    "stats",
+    "genome",
+    "ergastf1"
+  ],
+  "target_data_used_for_selection": false,
+  "limitations": [
+    "One recovered batch briefly exceeded configured CPU concurrency 6, reaching 7. All runs completed successfully.",
+    "The original manifest bytes were accidentally overwritten and cannot be recovered byte-for-byte. Its original per-file hash list was reconstructed from the first local read. Current and reconstructed manifests are preserved.",
+    "One adopted-process launcher record has no manifest hash field. The aggregate launch record binds the current manifest.",
+    "P2-derived training provenance remains a documented limitation.",
+    "All target databases were observed historically, so this is an exploratory frozen-endpoint evaluation, not a blind confirmation."
+  ],
+  "evidence_directory": "evidence/",
+  "evidence_files_sha256_file": "evidence/evidence-files.sha256",
+  "evidence_file_count": 22,
+  "report_file": "report.md",
+  "report_sha256": "eb3f1a6af2324a70415ece846e401a6eef7512d8c13685e52444e6bfca19846e",
+  "protocol_sha256": "39a85a7ad3486dd4dc287348dc6170ce248e716375cf726aa8dbdb5e5904d842",
+  "complete_server_test_suite": {
+    "command": "python -B -m unittest discover -s /home/liushuaixi/weilin/k0-balanced-meta-20261216 -p test_*.py -v",
+    "tests": 30,
+    "status": "passed",
+    "duration_seconds": 151.671
+  }
+}

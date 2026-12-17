@@ -1,0 +1,1226 @@
+{
+  "protocol": "k0-source-only-selection-v1",
+  "selection_use": "source-validation-only",
+  "target_databases_read": [],
+  "candidate_rule": "minimum macro K0 unique-query logQ95 over three source databases, candidates are post-initialization global steps 2000, 3000 and 4000",
+  "meta_candidates": [
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 42,
+      "step": 2000,
+      "file": "42SO-lambda0-2000.npz",
+      "sha256": "e1e0f67540da728d04aa2796d4c2f9bab6a5a51e27b0f21d1e546ac93257b7d7",
+      "checkpoint": "42SO-lambda0-2000.pt",
+      "checkpoint_sha256": "1223feeba06a7828ec8eea7f42cfc0313f355dccbd39ccc80b1a046e542901de",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 4.969617267449697,
+      "database_log_q95": {
+        "chembl": 7.195609152317047,
+        "legalacts": 4.444735288619995,
+        "telstra": 3.2685073614120483
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 42,
+      "step": 3000,
+      "file": "42SO-lambda0-3000.npz",
+      "sha256": "8e6da759234e050c822a710aab191345f9f6d1206410a5b705381fd1698ddd9e",
+      "checkpoint": "42SO-lambda0-3000.pt",
+      "checkpoint_sha256": "d889303facabea7f9c424d68ad93298b461c4350d63c2ea3e5cf1409a745bfe8",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 5.637746016184489,
+      "database_log_q95": {
+        "chembl": 8.1720712184906,
+        "legalacts": 5.129584193229675,
+        "telstra": 3.611582636833191
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 42,
+      "step": 4000,
+      "file": "42SO-lambda0-4000.npz",
+      "sha256": "660c592b545c228e8a4866934a12571a8653b91d2f3449a36534b3ce787b5a50",
+      "checkpoint": "42SO-lambda0-4000.pt",
+      "checkpoint_sha256": "0624635c633e8690206bf516ab4c1e6b84c59957af8526a022ceded2e6c05509",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 7.3188075224558515,
+      "database_log_q95": {
+        "chembl": 10.15427851676941,
+        "legalacts": 6.415575623512268,
+        "telstra": 5.3865684270858765
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 2000,
+      "file": "43SO-lambda0-2000.npz",
+      "sha256": "9425fee8c4f5b08b75d80122ef977da256faeda6fb9fc9c04705305fa0e3e90f",
+      "checkpoint": "43SO-lambda0-2000.pt",
+      "checkpoint_sha256": "7105a4b7fd0f29ee4851e442fa40538c17520ed4abe50ab03679ae99ff6d5b3c",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 3.942973479628563,
+      "database_log_q95": {
+        "chembl": 6.0509033203125,
+        "legalacts": 3.4442811459302902,
+        "telstra": 2.3337359726428986
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 3000,
+      "file": "43SO-lambda0-3000.npz",
+      "sha256": "aa0cda77a8905a43912805a2fc1e689c54f115c5b69a66646cdafb547c69b4e6",
+      "checkpoint": "43SO-lambda0-3000.pt",
+      "checkpoint_sha256": "b5f7852110419d76af5f3f02f2cf9f50d27c4e9cb815750503a99fbb86c4bd69",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 4.843740065892537,
+      "database_log_q95": {
+        "chembl": 7.608067274093628,
+        "legalacts": 4.07666540145874,
+        "telstra": 2.846487522125244
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 4000,
+      "file": "43SO-lambda0-4000.npz",
+      "sha256": "15a431797e923999e8a4917bb00fba0b311191c28af0d7995af0df6ef1e21a1d",
+      "checkpoint": "43SO-lambda0-4000.pt",
+      "checkpoint_sha256": "f95e4914f49decb919bcdc1bae543eabb808d5bf14657ee6578efde2d320f478",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 5.6824009617169695,
+      "database_log_q95": {
+        "chembl": 8.194026231765747,
+        "legalacts": 5.081306338310242,
+        "telstra": 3.7718703150749207
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 2000,
+      "file": "44SO-lambda0-2000.npz",
+      "sha256": "160a26e5acf3044432b4ffffe1467a1b54b579bd8538d66a307d7c563af4f4d1",
+      "checkpoint": "44SO-lambda0-2000.pt",
+      "checkpoint_sha256": "49a2018666eb1a7e067e7d7f2b6ca83a82c69757b368bd19e7e14013a48d8393",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 7.4868091742197675,
+      "database_log_q95": {
+        "chembl": 9.091338515281677,
+        "legalacts": 6.193810820579529,
+        "telstra": 7.175278186798096
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 3000,
+      "file": "44SO-lambda0-3000.npz",
+      "sha256": "78854c9cb97de3b3621c8d10f7182f087d55c3982b385b9c8b9a0d6a1d83fbf4",
+      "checkpoint": "44SO-lambda0-3000.pt",
+      "checkpoint_sha256": "2a2556c1a5aede53319be89fa5da1f209113f4d14fe6f921b17a21c7e572c1c6",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 6.824820786714554,
+      "database_log_q95": {
+        "chembl": 10.373300075531006,
+        "legalacts": 6.23262032866478,
+        "telstra": 3.868541955947876
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 4000,
+      "file": "44SO-lambda0-4000.npz",
+      "sha256": "dd0e492ac7a05dcdfe3350262f61d1b23de85b44f7a7c6a94ec556237a5c9044",
+      "checkpoint": "44SO-lambda0-4000.pt",
+      "checkpoint_sha256": "842c45d33956f10d76ee8ffb1e60984dd64f9148e43ab8e5f42b1b3ccf7e9f6c",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 10.235860308011373,
+      "database_log_q95": {
+        "chembl": 11.275216460227966,
+        "legalacts": 9.223182678222656,
+        "telstra": 10.209181785583496
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 2000,
+      "file": "42SO-lambda1-2000.npz",
+      "sha256": "5f361c7e69961c4b8bb56ea33c761e174a187c6b44cd5e5dda7a07519ca40044",
+      "checkpoint": "42SO-lambda1-2000.pt",
+      "checkpoint_sha256": "2b30500fb8993b8db5eaa6271aef948ffcd5c1c23f1c7319e76aef7ad18bee2e",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.858029921849569,
+      "database_log_q95": {
+        "chembl": 4.451601982116699,
+        "legalacts": 2.443971276283264,
+        "telstra": 1.6785165071487427
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 3000,
+      "file": "42SO-lambda1-3000.npz",
+      "sha256": "7bb397052abd78ef79e4e89c3ae7d1a410fb4dffbe38e12f0d10317029972f5c",
+      "checkpoint": "42SO-lambda1-3000.pt",
+      "checkpoint_sha256": "6e08b21e7a7e1d1586480d5f0433dafba57c0068b81a180393ca073a3190289b",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.716456870237986,
+      "database_log_q95": {
+        "chembl": 4.10141909122467,
+        "legalacts": 2.323168694972992,
+        "telstra": 1.7247828245162964
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 4000,
+      "file": "42SO-lambda1-4000.npz",
+      "sha256": "a8cbe29c0285e9ef500301674add12498d90d37316e1f9a663274a5365895358",
+      "checkpoint": "42SO-lambda1-4000.pt",
+      "checkpoint_sha256": "5d86929e1298c2244367f63354891347bfe4c8b47cda56fe590cbd439e7c80d0",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.925890346368154,
+      "database_log_q95": {
+        "chembl": 4.275342345237732,
+        "legalacts": 2.3906986713409424,
+        "telstra": 2.1116300225257874
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 43,
+      "step": 2000,
+      "file": "43SO-lambda1-2000.npz",
+      "sha256": "9ffb9cc21c49efa00a58705651be34f43575f2d460148aa7242ee682b07deb52",
+      "checkpoint": "43SO-lambda1-2000.pt",
+      "checkpoint_sha256": "80ef2fa9fc6ac08d46ca96cd81bf49db23ea50ff9aa5097261da6812a00ca240",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.857817053794861,
+      "database_log_q95": {
+        "chembl": 4.470096588134766,
+        "legalacts": 2.308244466781616,
+        "telstra": 1.7951101064682007
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 43,
+      "step": 3000,
+      "file": "43SO-lambda1-3000.npz",
+      "sha256": "909536f6bd3a6dd3d5713c495917abb8aa3e6b5e898234efdfb895e9d16d881f",
+      "checkpoint": "43SO-lambda1-3000.pt",
+      "checkpoint_sha256": "dcf7d4540dab880653a3941523eb2309e13837221f9f0b3607e4ae44b065388b",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.904969791571299,
+      "database_log_q95": {
+        "chembl": 4.712757349014282,
+        "legalacts": 2.344850480556488,
+        "telstra": 1.6573015451431274
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 43,
+      "step": 4000,
+      "file": "43SO-lambda1-4000.npz",
+      "sha256": "58a05ff64a38b7ba887916bca518e7581a92cad135b4f13486f4f831f4440bb7",
+      "checkpoint": "43SO-lambda1-4000.pt",
+      "checkpoint_sha256": "de78da8edf5b3e948de97b8057257e02f5631056111a4dc4e54dc15edb1a6bd3",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.8648029565811157,
+      "database_log_q95": {
+        "chembl": 4.397909879684448,
+        "legalacts": 2.314715266227722,
+        "telstra": 1.8817837238311768
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 2000,
+      "file": "44SO-lambda1-2000.npz",
+      "sha256": "4eb21f7adf384e7d1006050e4404a8c459692ca36a25488fed0b7f15917a6c10",
+      "checkpoint": "44SO-lambda1-2000.pt",
+      "checkpoint_sha256": "13ebd03421b4baf1128fe025dfdb11d9edb771a86a6820d34d26bd6b78327eea",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.810793936252594,
+      "database_log_q95": {
+        "chembl": 4.353597819805145,
+        "legalacts": 2.4868584871292114,
+        "telstra": 1.5919255018234253
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 3000,
+      "file": "44SO-lambda1-3000.npz",
+      "sha256": "4ec32d55da6b8a9d95bfd15c07566c4d76ecf79b9037000030d60dd0dd854540",
+      "checkpoint": "44SO-lambda1-3000.pt",
+      "checkpoint_sha256": "90ec1c04870f37a946adc07bdc5fc2b5f426af1532d48e8886cff74095917662",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.760899841785431,
+      "database_log_q95": {
+        "chembl": 4.22160792350769,
+        "legalacts": 2.4504474997520447,
+        "telstra": 1.6106441020965576
+      }
+    },
+    {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 4000,
+      "file": "44SO-lambda1-4000.npz",
+      "sha256": "310e8658a0ecf771087b53100bd220bd2dff4a75798b5b8585bf8bc936c2b887",
+      "checkpoint": "44SO-lambda1-4000.pt",
+      "checkpoint_sha256": "8e0334f7c6336ff8025490efd4595bd9fc33e463b8894a225f90a1760fef6566",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9202114741007485,
+      "database_log_q95": {
+        "chembl": 4.789309620857239,
+        "legalacts": 2.317129135131836,
+        "telstra": 1.6541956663131714
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 42,
+      "step": 2000,
+      "file": "42ERM-lambda0-2000.npz",
+      "sha256": "19ea992349a89cc5929899c5eab46bcab9c612a947c29b474f25c288f018fcb5",
+      "checkpoint": "42ERM-lambda0-2000.pt",
+      "checkpoint_sha256": "2e8062987dd9ef76833abf9572575faede545694897cf6f322e62e0d9a8da4a7",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 6.365020722150803,
+      "database_log_q95": {
+        "chembl": 9.047242760658264,
+        "legalacts": 5.504524499177933,
+        "telstra": 4.543294906616211
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 42,
+      "step": 3000,
+      "file": "42ERM-lambda0-3000.npz",
+      "sha256": "8468af492cff0393d5525fe03a0f28d48f2e2a2f0a4e35731238d360b8d7f4d5",
+      "checkpoint": "42ERM-lambda0-3000.pt",
+      "checkpoint_sha256": "95368f49169fd79534f8d0c81d3c19270aca34791d3489406dd5a02cec4276d9",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 8.635645151138306,
+      "database_log_q95": {
+        "chembl": 11.395338535308838,
+        "legalacts": 7.979028820991516,
+        "telstra": 6.532568097114563
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 42,
+      "step": 4000,
+      "file": "42ERM-lambda0-4000.npz",
+      "sha256": "55f6ea7ffb0d80dcc05d1372130b1fed3d56594cadfb1c80927352c7c092d6f0",
+      "checkpoint": "42ERM-lambda0-4000.pt",
+      "checkpoint_sha256": "5ddcf266aebeeddab1b32fcbfa2a99bfe4897d87840d97393b2dcf4ace7928d2",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 11.463514566421509,
+      "database_log_q95": {
+        "chembl": 13.985320091247559,
+        "legalacts": 10.630791902542114,
+        "telstra": 9.774431705474854
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 2000,
+      "file": "43ERM-lambda0-2000.npz",
+      "sha256": "1c60c6649b6a1ba9ae5e128604ab8723226fae4b63d54eeddf8f8ac1122aaba3",
+      "checkpoint": "43ERM-lambda0-2000.pt",
+      "checkpoint_sha256": "2f3896152d50ba5f7dc4301fa4388b5cfd3327385d44c5d49fe18799a4376d33",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 11.096566994984945,
+      "database_log_q95": {
+        "chembl": 12.558966040611267,
+        "legalacts": 9.3495774269104,
+        "telstra": 11.381157517433167
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 3000,
+      "file": "43ERM-lambda0-3000.npz",
+      "sha256": "8dc6b2f6932afc497390c611bc6be1d9625cab73f03cedfdb2e76b62277a0ced",
+      "checkpoint": "43ERM-lambda0-3000.pt",
+      "checkpoint_sha256": "f19d1ff024d06a3ce1efd6f7741ab467b348319795909cad2eeeaeb260bcfd13",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 20.425379554430645,
+      "database_log_q95": {
+        "chembl": 23.509907960891724,
+        "legalacts": 19.037790417671204,
+        "telstra": 18.728440284729004
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 4000,
+      "file": "43ERM-lambda0-4000.npz",
+      "sha256": "60e2e6c30ee3d6b3f30c8d2e87c205d90e22d903432eab1da8c3b488b72a5cdc",
+      "checkpoint": "43ERM-lambda0-4000.pt",
+      "checkpoint_sha256": "167f8bdfd225178e55d560a0ff0f96cc540e9be7cc9547b19e639db0850548b3",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 16.575989107290905,
+      "database_log_q95": {
+        "chembl": 18.319605469703674,
+        "legalacts": 14.699100077152252,
+        "telstra": 16.709261775016785
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 2000,
+      "file": "44ERM-lambda0-2000.npz",
+      "sha256": "44e1e1a63a3cbf6bfad4572711c1b1ec25f8e493a581236e94f58ce509e832a1",
+      "checkpoint": "44ERM-lambda0-2000.pt",
+      "checkpoint_sha256": "a299d305956b20c0bf6426b6dfcade88ec569a5937be172dcfd4f350d983c952",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 3.6625020702679953,
+      "database_log_q95": {
+        "chembl": 5.874352216720581,
+        "legalacts": 3.1327500343322754,
+        "telstra": 1.9804039597511292
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 3000,
+      "file": "44ERM-lambda0-3000.npz",
+      "sha256": "b8d0d925702ee91c4c67cf3e5351b44069c6c295c2e8cebfc2fdecd6a9f8a474",
+      "checkpoint": "44ERM-lambda0-3000.pt",
+      "checkpoint_sha256": "48549e4d01a0d67c0c489b2dbc0d5f08d464b0104dbcfb1228159b1e5f0381ee",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 6.033967872460683,
+      "database_log_q95": {
+        "chembl": 8.475086331367493,
+        "legalacts": 5.252526938915253,
+        "telstra": 4.374290347099304
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 4000,
+      "file": "44ERM-lambda0-4000.npz",
+      "sha256": "8b646b100e24127977918f88ea030cf89bdf14442fb79c301e586db6ee671a66",
+      "checkpoint": "44ERM-lambda0-4000.pt",
+      "checkpoint_sha256": "ea69aeb8075c46dea27e01c69a965a4f7fe7289f641c47aabfc4de0497361e8b",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 5.721957405408223,
+      "database_log_q95": {
+        "chembl": 8.231849193572998,
+        "legalacts": 4.487688183784485,
+        "telstra": 4.4463348388671875
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 2000,
+      "file": "42ERM-lambda1-2000.npz",
+      "sha256": "c48b986b88348e5f4d63e93a2260d87b53fbd45f69293f79296cfa1da7cf51c4",
+      "checkpoint": "42ERM-lambda1-2000.pt",
+      "checkpoint_sha256": "2191fcfe293524388de56bc5c18674c87c2df3964568f52eecfa3d340cd9bddc",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9876413345336914,
+      "database_log_q95": {
+        "chembl": 4.488367557525635,
+        "legalacts": 2.4711191654205322,
+        "telstra": 2.0034372806549072
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 3000,
+      "file": "42ERM-lambda1-3000.npz",
+      "sha256": "24b81472c00a943d4a7d165d728c577bddfd68deb84da93d1fc9599234714b05",
+      "checkpoint": "42ERM-lambda1-3000.pt",
+      "checkpoint_sha256": "6383a30e57e7f1f0179dfe0a07356a8d1f3a55386f672017c44bd886b23dbf44",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9213384985923767,
+      "database_log_q95": {
+        "chembl": 4.681528210639954,
+        "legalacts": 2.300284206867218,
+        "telstra": 1.7822030782699585
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 4000,
+      "file": "42ERM-lambda1-4000.npz",
+      "sha256": "b5b0b95edd0e0f9567211b673e881f42820dcfa64498b5e99434477c60027d64",
+      "checkpoint": "42ERM-lambda1-4000.pt",
+      "checkpoint_sha256": "ff2cb4349e5ef78beaa6b1413ddcc996c050726e21664a6243f2a91dae79da93",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.806928833325704,
+      "database_log_q95": {
+        "chembl": 4.3145458698272705,
+        "legalacts": 2.271249294281006,
+        "telstra": 1.8349913358688354
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 43,
+      "step": 2000,
+      "file": "43ERM-lambda1-2000.npz",
+      "sha256": "d40459189bb124b1f2111d23946f3ceb09ec9d735ec32cd00e789a18d43c22aa",
+      "checkpoint": "43ERM-lambda1-2000.pt",
+      "checkpoint_sha256": "a71a76e39e5865a874bcd230d00c7c34043ecbe46a844842dcc7c10cdbc92e8b",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.87891948223114,
+      "database_log_q95": {
+        "chembl": 4.452405273914337,
+        "legalacts": 2.420770585536957,
+        "telstra": 1.7635825872421265
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 43,
+      "step": 3000,
+      "file": "43ERM-lambda1-3000.npz",
+      "sha256": "df9b6f3cb99c55520afdffd9bef2f43838692a4e1e6480a33cdb15b4c09ae6a1",
+      "checkpoint": "43ERM-lambda1-3000.pt",
+      "checkpoint_sha256": "b7c3e0864bc4fd3f7773cd168fab20ba9cd36feba465cd57a27f92e06cd5d344",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9370534221331277,
+      "database_log_q95": {
+        "chembl": 4.641402721405029,
+        "legalacts": 2.34514057636261,
+        "telstra": 1.8246169686317444
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 43,
+      "step": 4000,
+      "file": "43ERM-lambda1-4000.npz",
+      "sha256": "4bc15586c7a2b2a0761f43cfdb2534df5fb398fdd7b8ce4f5e9c0cd1e0f7d1ed",
+      "checkpoint": "43ERM-lambda1-4000.pt",
+      "checkpoint_sha256": "e00a8155456251b5baae04297d8c9c42c7e8e934111378b6cd437a7e7d54c1d7",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.7990720669428506,
+      "database_log_q95": {
+        "chembl": 4.300844430923462,
+        "legalacts": 2.2793688774108887,
+        "telstra": 1.8170028924942017
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 2000,
+      "file": "44ERM-lambda1-2000.npz",
+      "sha256": "5a4d551f6ae93c1062ba2ed9acaa6586008c1d6ac7088f4e5720c15c33bae2e3",
+      "checkpoint": "44ERM-lambda1-2000.pt",
+      "checkpoint_sha256": "4cbf24551051a16e71fe342360a29ad761614d5f6462ee5a900ce55af7ddda3d",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.8589428265889487,
+      "database_log_q95": {
+        "chembl": 4.372685790061951,
+        "legalacts": 2.3324103355407715,
+        "telstra": 1.8717323541641235
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 3000,
+      "file": "44ERM-lambda1-3000.npz",
+      "sha256": "0ba44ae1e0ce99965c45c6e71a6201258d9117095ac9771ecdb7d068dfad1218",
+      "checkpoint": "44ERM-lambda1-3000.pt",
+      "checkpoint_sha256": "ecdb445696494131b2e13fdd7c82db8ef25512a25ee2faa744f1aa32e1698f1e",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.8782496452331543,
+      "database_log_q95": {
+        "chembl": 4.256742715835571,
+        "legalacts": 2.3265106678009033,
+        "telstra": 2.0514955520629883
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 4000,
+      "file": "44ERM-lambda1-4000.npz",
+      "sha256": "2ee3d3e90aec13a0d5fe42aedcc3a38ead06b746678d4bf95b2cd2fddc06be7a",
+      "checkpoint": "44ERM-lambda1-4000.pt",
+      "checkpoint_sha256": "b130847912d84d8d2722cdd35dc079395743a3a56a57b0ab17d6b8cd6988ee06",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.765563686688741,
+      "database_log_q95": {
+        "chembl": 4.0350213050842285,
+        "legalacts": 2.357580304145813,
+        "telstra": 1.9040894508361816
+      }
+    }
+  ],
+  "selected_by_arm": {
+    "SO_lambda0": {
+      "initialization": "SO",
+      "lambda_before": 0,
+      "seed": 43,
+      "step": 2000,
+      "file": "43SO-lambda0-2000.npz",
+      "sha256": "9425fee8c4f5b08b75d80122ef977da256faeda6fb9fc9c04705305fa0e3e90f",
+      "checkpoint": "43SO-lambda0-2000.pt",
+      "checkpoint_sha256": "7105a4b7fd0f29ee4851e442fa40538c17520ed4abe50ab03679ae99ff6d5b3c",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "SO",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 3.942973479628563,
+      "database_log_q95": {
+        "chembl": 6.0509033203125,
+        "legalacts": 3.4442811459302902,
+        "telstra": 2.3337359726428986
+      }
+    },
+    "SO_lambda1": {
+      "initialization": "SO",
+      "lambda_before": 1,
+      "seed": 42,
+      "step": 3000,
+      "file": "42SO-lambda1-3000.npz",
+      "sha256": "7bb397052abd78ef79e4e89c3ae7d1a410fb4dffbe38e12f0d10317029972f5c",
+      "checkpoint": "42SO-lambda1-3000.pt",
+      "checkpoint_sha256": "6e08b21e7a7e1d1586480d5f0433dafba57c0068b81a180393ca073a3190289b",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "SO",
+        "lambda_before": 1.0,
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.716456870237986,
+      "database_log_q95": {
+        "chembl": 4.10141909122467,
+        "legalacts": 2.323168694972992,
+        "telstra": 1.7247828245162964
+      }
+    },
+    "ERM_lambda0": {
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "seed": 44,
+      "step": 2000,
+      "file": "44ERM-lambda0-2000.npz",
+      "sha256": "44e1e1a63a3cbf6bfad4572711c1b1ec25f8e493a581236e94f58ce509e832a1",
+      "checkpoint": "44ERM-lambda0-2000.pt",
+      "checkpoint_sha256": "a299d305956b20c0bf6426b6dfcade88ec569a5937be172dcfd4f350d983c952",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 0.0,
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 3.6625020702679953,
+      "database_log_q95": {
+        "chembl": 5.874352216720581,
+        "legalacts": 3.1327500343322754,
+        "telstra": 1.9804039597511292
+      }
+    },
+    "ERM_lambda1": {
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "seed": 44,
+      "step": 4000,
+      "file": "44ERM-lambda1-4000.npz",
+      "sha256": "2ee3d3e90aec13a0d5fe42aedcc3a38ead06b746678d4bf95b2cd2fddc06be7a",
+      "checkpoint": "44ERM-lambda1-4000.pt",
+      "checkpoint_sha256": "b130847912d84d8d2722cdd35dc079395743a3a56a57b0ab17d6b8cd6988ee06",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "lambda_before": 1.0,
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.765563686688741,
+      "database_log_q95": {
+        "chembl": 4.0350213050842285,
+        "legalacts": 2.357580304145813,
+        "telstra": 1.9040894508361816
+      }
+    }
+  },
+  "selected_meta": {
+    "initialization": "SO",
+    "lambda_before": 1,
+    "seed": 42,
+    "step": 3000,
+    "file": "42SO-lambda1-3000.npz",
+    "sha256": "7bb397052abd78ef79e4e89c3ae7d1a410fb4dffbe38e12f0d10317029972f5c",
+    "checkpoint": "42SO-lambda1-3000.pt",
+    "checkpoint_sha256": "6e08b21e7a7e1d1586480d5f0433dafba57c0068b81a180393ca073a3190289b",
+    "checkpoint_identity": {
+      "seed": 42,
+      "initialization": "SO",
+      "lambda_before": 1.0,
+      "global_step": 3000,
+      "optimizer_step": 2000,
+      "optimizer_reset": true
+    },
+    "macro_log_q95": 2.716456870237986,
+    "database_log_q95": {
+      "chembl": 4.10141909122467,
+      "legalacts": 2.323168694972992,
+      "telstra": 1.7247828245162964
+    }
+  },
+  "erm_candidates": [
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 42,
+      "step": 2000,
+      "file": "42ERM-control-2000.npz",
+      "sha256": "089d28ef793ecd25740387be3a1f4ba57cf5dd10f7980d7b76b5400fc473340a",
+      "checkpoint": "42ERM-control-2000.pt",
+      "checkpoint_sha256": "427fcf5d98b698bf65e5e6b786e6935d88e70345d4f4fe4472bc5ba8a5a3e256",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9771166245142617,
+      "database_log_q95": {
+        "chembl": 4.410964131355286,
+        "legalacts": 2.2894721031188965,
+        "telstra": 2.2309136390686035
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 42,
+      "step": 3000,
+      "file": "42ERM-control-3000.npz",
+      "sha256": "e591a5c8b1c9054d3d6e913d552af7300e411dfa7145f13a202c94fa3f49ad68",
+      "checkpoint": "42ERM-control-3000.pt",
+      "checkpoint_sha256": "8e73de77e05f61f43026edccf81ef86d35524adaf8134bb0a17e08f7f79fc9e9",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9066653847694397,
+      "database_log_q95": {
+        "chembl": 4.467857778072357,
+        "legalacts": 2.28534197807312,
+        "telstra": 1.9667963981628418
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 42,
+      "step": 4000,
+      "file": "42ERM-control-4000.npz",
+      "sha256": "2c3326ac16cc959c84c8fab6c0fb92b907496108bd3b1958aae660bbcefdbc2f",
+      "checkpoint": "42ERM-control-4000.pt",
+      "checkpoint_sha256": "59ec34dc389e5dcd511ac68e066697c4bbd7d742a8912be96b859cdc050567e3",
+      "checkpoint_identity": {
+        "seed": 42,
+        "initialization": "ERM",
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.967631916205088,
+      "database_log_q95": {
+        "chembl": 4.454416394233704,
+        "legalacts": 2.4770439863204956,
+        "telstra": 1.9714353680610657
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 43,
+      "step": 2000,
+      "file": "43ERM-control-2000.npz",
+      "sha256": "00bd37729f7e8ba176c8316b61ef818f9ab3afd1d7d4be0e255775bb02226b52",
+      "checkpoint": "43ERM-control-2000.pt",
+      "checkpoint_sha256": "b4f61cf8376fe79c781639dcf7e59da50e2ce7b10d4b8af9114b6f850dc27f80",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.8574799299240112,
+      "database_log_q95": {
+        "chembl": 4.399168252944946,
+        "legalacts": 2.3240069150924683,
+        "telstra": 1.8492646217346191
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 43,
+      "step": 3000,
+      "file": "43ERM-control-3000.npz",
+      "sha256": "71674d8a47641a9e5eadb42ea1f8668cdb10861cb204deda51276b607958367d",
+      "checkpoint": "43ERM-control-3000.pt",
+      "checkpoint_sha256": "4ffa7e57926796b4e16856bc8d0009ec020b598965adfc69bb20ea5f1f1cb143",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9769916931788125,
+      "database_log_q95": {
+        "chembl": 4.556441903114319,
+        "legalacts": 2.3852564096450806,
+        "telstra": 1.9892767667770386
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 43,
+      "step": 4000,
+      "file": "43ERM-control-4000.npz",
+      "sha256": "02d09c79cd70cf6e060b09ea64b2d01cc6dff123c343e36296514539c5868246",
+      "checkpoint": "43ERM-control-4000.pt",
+      "checkpoint_sha256": "dcf449bffa092387facd0879349c54eedc9444f484c6f5ce524034a13bba7e8f",
+      "checkpoint_identity": {
+        "seed": 43,
+        "initialization": "ERM",
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 3.0903022289276123,
+      "database_log_q95": {
+        "chembl": 4.702881932258606,
+        "legalacts": 2.3775511980056763,
+        "telstra": 2.1904735565185547
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 44,
+      "step": 2000,
+      "file": "44ERM-control-2000.npz",
+      "sha256": "178aeea22046955d84ac27463572a8f0737dca8531b942d665bca14c90119b34",
+      "checkpoint": "44ERM-control-2000.pt",
+      "checkpoint_sha256": "81ac52faf1c31b9ba26bd78c297e641243e320a6be840327b8e7d8c1f5204f20",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "global_step": 2000,
+        "optimizer_step": 1000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.9364618062973022,
+      "database_log_q95": {
+        "chembl": 4.307361006736755,
+        "legalacts": 2.395663022994995,
+        "telstra": 2.1063613891601562
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 44,
+      "step": 3000,
+      "file": "44ERM-control-3000.npz",
+      "sha256": "dede9490dde3bbd588dd187384acb03313423596b6ce1ab7dadde815619e7038",
+      "checkpoint": "44ERM-control-3000.pt",
+      "checkpoint_sha256": "c6da2661b096d4d2a713a758d97c4d07a2e34de863141287da6abe1c99c3d2cd",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "global_step": 3000,
+        "optimizer_step": 2000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.822047015031179,
+      "database_log_q95": {
+        "chembl": 4.119928777217865,
+        "legalacts": 2.3781611919403076,
+        "telstra": 1.9680510759353638
+      }
+    },
+    {
+      "initialization": "ERM",
+      "lambda_before": null,
+      "seed": 44,
+      "step": 4000,
+      "file": "44ERM-control-4000.npz",
+      "sha256": "09302bb5f235184f66a927fd444781e78bbe164045f33e25c3ff7df7f8dc3eb2",
+      "checkpoint": "44ERM-control-4000.pt",
+      "checkpoint_sha256": "57819b8e78cd5a44fea9928ade8d3c9f1e7c2aa557741b65e950b0643dc64543",
+      "checkpoint_identity": {
+        "seed": 44,
+        "initialization": "ERM",
+        "global_step": 4000,
+        "optimizer_step": 3000,
+        "optimizer_reset": true
+      },
+      "macro_log_q95": 2.998884916305542,
+      "database_log_q95": {
+        "chembl": 4.0923192501068115,
+        "legalacts": 2.75380802154541,
+        "telstra": 2.1505274772644043
+      }
+    }
+  ],
+  "selected_erm": {
+    "initialization": "ERM",
+    "lambda_before": null,
+    "seed": 44,
+    "step": 3000,
+    "file": "44ERM-control-3000.npz",
+    "sha256": "dede9490dde3bbd588dd187384acb03313423596b6ce1ab7dadde815619e7038",
+    "checkpoint": "44ERM-control-3000.pt",
+    "checkpoint_sha256": "c6da2661b096d4d2a713a758d97c4d07a2e34de863141287da6abe1c99c3d2cd",
+    "checkpoint_identity": {
+      "seed": 44,
+      "initialization": "ERM",
+      "global_step": 3000,
+      "optimizer_step": 2000,
+      "optimizer_reset": true
+    },
+    "macro_log_q95": 2.822047015031179,
+    "database_log_q95": {
+      "chembl": 4.119928777217865,
+      "legalacts": 2.3781611919403076,
+      "telstra": 1.9680510759353638
+    }
+  }
+}

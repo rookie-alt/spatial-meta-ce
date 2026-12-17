@@ -1,0 +1,744 @@
+{
+  "status": "independently-recomputed",
+  "rows": [
+    {
+      "arm": "SO-lambda0",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 521,
+      "log_q95": 6.3728021644683075,
+      "q95": 585.6967501779308,
+      "log_mae": 2.721367972103378
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 766,
+      "log_q95": 5.797768195224442,
+      "q95": 330.163705034016,
+      "log_mae": 2.349530517090475
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 2603,
+      "log_q95": 4.6022731722591725,
+      "q95": 99.71075212776994,
+      "log_mae": 1.9485730011106595
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2749,
+      "log_q95": 4.589630992836223,
+      "q95": 98.4582268970764,
+      "log_mae": 1.921640646080584
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 2503,
+      "log_q95": 3.8118187544999973,
+      "q95": 45.232687471131186,
+      "log_mae": 1.0678850215396258
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 2647,
+      "log_q95": 3.786129111419507,
+      "q95": 44.08812818187792,
+      "log_mae": 1.0295642516529786
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1699,
+      "log_q95": 7.728862497741265,
+      "q95": 2273.2013501362007,
+      "log_mae": 2.6513753224676235
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2302,
+      "log_q95": 6.718916910107019,
+      "q95": 827.9203135723598,
+      "log_mae": 2.414074602396651
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1258,
+      "log_q95": 4.4246343780003095,
+      "q95": 83.48260021967057,
+      "log_mae": 1.879434292766265
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 1422,
+      "log_q95": 4.420173578875133,
+      "q95": 83.11378354906394,
+      "log_mae": 1.9128456829170386
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 1158,
+      "log_q95": 2.9647850919089107,
+      "q95": 19.390642909304603,
+      "log_mae": 0.8080679430711826
+    },
+    {
+      "arm": "SO-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 1306,
+      "log_q95": 2.913291355148888,
+      "q95": 18.41834966299148,
+      "log_mae": 0.8273279629112611
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 521,
+      "log_q95": 3.307794578541469,
+      "q95": 27.324796278644456,
+      "log_mae": 1.1102551103995908
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 766,
+      "log_q95": 3.075139836061611,
+      "q95": 21.65290955741501,
+      "log_mae": 0.9576774421865136
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 2603,
+      "log_q95": 4.537583421185647,
+      "q95": 93.4703805785188,
+      "log_mae": 1.2483261742936207
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2749,
+      "log_q95": 4.373947233557982,
+      "q95": 79.35755001275207,
+      "log_mae": 1.1973711398363667
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 2503,
+      "log_q95": 4.1268797205268415,
+      "q95": 61.98428082649906,
+      "log_mae": 1.137556012101966
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 2647,
+      "log_q95": 4.081648877266772,
+      "q95": 59.24575578481236,
+      "log_mae": 1.0946600525747514
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1699,
+      "log_q95": 3.767067622795879,
+      "q95": 43.253069156988296,
+      "log_mae": 0.8374227238140489
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2302,
+      "log_q95": 2.980322944455407,
+      "q95": 19.69604005376332,
+      "log_mae": 0.7435284685414525
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1258,
+      "log_q95": 2.975117797684518,
+      "q95": 19.59193310255007,
+      "log_mae": 0.817807497946663
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 1422,
+      "log_q95": 2.9568614230052477,
+      "q95": 19.23778232374736,
+      "log_mae": 0.8382721817650887
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 1158,
+      "log_q95": 2.5590993656277727,
+      "q95": 12.924175207448629,
+      "log_mae": 0.7958921947997134
+    },
+    {
+      "arm": "SO-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 1306,
+      "log_q95": 2.533569252170025,
+      "q95": 12.598395777650886,
+      "log_mae": 0.8167085905950676
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 521,
+      "log_q95": 5.829478069354536,
+      "q95": 340.18108179745326,
+      "log_mae": 2.221575802853181
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 766,
+      "log_q95": 5.403633933803125,
+      "q95": 222.29162587066398,
+      "log_mae": 1.8003370858828236
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 2603,
+      "log_q95": 4.292512027093615,
+      "q95": 73.14999265954977,
+      "log_mae": 1.5601071626681706
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2749,
+      "log_q95": 4.232242382929435,
+      "q95": 68.8715237230546,
+      "log_mae": 1.5186707478717016
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 2503,
+      "log_q95": 3.95542538671348,
+      "q95": 52.218490478376246,
+      "log_mae": 1.1005295141310942
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 2647,
+      "log_q95": 3.8754311927293355,
+      "q95": 48.204003529472054,
+      "log_mae": 1.0564825624535732
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1699,
+      "log_q95": 7.387561626363969,
+      "q95": 1615.7958687497455,
+      "log_mae": 2.2467249558420703
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2302,
+      "log_q95": 6.631780881905874,
+      "q95": 758.9275042776192,
+      "log_mae": 2.0597635073104423
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1258,
+      "log_q95": 4.1642194704981055,
+      "q95": 64.34262814695153,
+      "log_mae": 1.4861222137580772
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 1422,
+      "log_q95": 4.159094725952663,
+      "q95": 64.0175444303217,
+      "log_mae": 1.511066753453983
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 1158,
+      "log_q95": 2.9787409159606586,
+      "q95": 19.66305533402991,
+      "log_mae": 0.8415370283813403
+    },
+    {
+      "arm": "ERM-lambda0",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 1306,
+      "log_q95": 2.9182131066604726,
+      "q95": 18.50830105233656,
+      "log_mae": 0.8639373518565087
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 521,
+      "log_q95": 3.312589853474801,
+      "q95": 27.45614085428821,
+      "log_mae": 1.1378445351349584
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 766,
+      "log_q95": 2.9524437744074694,
+      "q95": 19.15303056081105,
+      "log_mae": 0.974460380244761
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 2603,
+      "log_q95": 4.6301770340336885,
+      "q95": 102.55506540493411,
+      "log_mae": 1.2624643435511649
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2749,
+      "log_q95": 4.483365377799407,
+      "q95": 88.53312832784547,
+      "log_mae": 1.2097118232240582
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 2503,
+      "log_q95": 4.374865519223135,
+      "q95": 79.43558134833239,
+      "log_mae": 1.1664056189924439
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 2647,
+      "log_q95": 4.251693729271425,
+      "q95": 70.22426236557942,
+      "log_mae": 1.118202516883909
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1699,
+      "log_q95": 3.7756133327498924,
+      "q95": 43.624257091596526,
+      "log_mae": 0.9790477920027
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2302,
+      "log_q95": 2.449611937312719,
+      "q95": 11.584243342705443,
+      "log_mae": 0.8931954569537253
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1258,
+      "log_q95": 3.0335983108938205,
+      "q95": 20.772360687653254,
+      "log_mae": 0.841948970181266
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 1422,
+      "log_q95": 3.019478940620747,
+      "q95": 20.480621555438073,
+      "log_mae": 0.861946768353789
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 1158,
+      "log_q95": 2.790718458659972,
+      "q95": 16.29277998121457,
+      "log_mae": 0.8153324436442366
+    },
+    {
+      "arm": "ERM-lambda1",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 1306,
+      "log_q95": 2.7512949534615103,
+      "q95": 15.662904131192015,
+      "log_mae": 0.8357130395248532
+    },
+    {
+      "arm": "ERM-control",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 521,
+      "log_q95": 3.103154310873097,
+      "q95": 22.268081067955844,
+      "log_mae": 1.0537536808651684
+    },
+    {
+      "arm": "ERM-control",
+      "database": "imdb",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 766,
+      "log_q95": 2.757022594210446,
+      "q95": 15.759711075482286,
+      "log_mae": 0.9085963587520272
+    },
+    {
+      "arm": "ERM-control",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 2603,
+      "log_q95": 4.606494177324876,
+      "q95": 100.13262009949787,
+      "log_mae": 1.2559338177768984
+    },
+    {
+      "arm": "ERM-control",
+      "database": "stats",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2749,
+      "log_q95": 4.469843254233221,
+      "q95": 87.35254499406656,
+      "log_mae": 1.2061675450563702
+    },
+    {
+      "arm": "ERM-control",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 2503,
+      "log_q95": 4.4599637098938,
+      "q95": 86.48448376904149,
+      "log_mae": 1.1809942164907647
+    },
+    {
+      "arm": "ERM-control",
+      "database": "stats",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 2647,
+      "log_q95": 4.401643231948276,
+      "q95": 81.59652372391024,
+      "log_mae": 1.1443833608539211
+    },
+    {
+      "arm": "ERM-control",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1699,
+      "log_q95": 5.041127789722051,
+      "q95": 154.6596923965978,
+      "log_mae": 0.911802022955837
+    },
+    {
+      "arm": "ERM-control",
+      "database": "genome",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 2302,
+      "log_q95": 4.138922552375058,
+      "q95": 62.735313596125366,
+      "log_mae": 0.7361927173925787
+    },
+    {
+      "arm": "ERM-control",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "unique-query",
+      "n": 1258,
+      "log_q95": 3.1297230445319357,
+      "q95": 22.868243555677044,
+      "log_mae": 0.8567802115912377
+    },
+    {
+      "arm": "ERM-control",
+      "database": "ergastf1",
+      "endpoint": "K0",
+      "population": "all-rows",
+      "n": 1422,
+      "log_q95": 3.0718142351813094,
+      "q95": 21.58113104859097,
+      "log_mae": 0.8765104612189721
+    },
+    {
+      "arm": "ERM-control",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "unique-query",
+      "n": 1158,
+      "log_q95": 2.75566085397218,
+      "q95": 15.731517050576132,
+      "log_mae": 0.8363039441938594
+    },
+    {
+      "arm": "ERM-control",
+      "database": "ergastf1",
+      "endpoint": "K100",
+      "population": "all-rows",
+      "n": 1306,
+      "log_q95": 2.6925056227580155,
+      "q95": 14.76987127015047,
+      "log_mae": 0.8561358201141459
+    }
+  ],
+  "comparisons": {
+    "SO-lambda0": {
+      "K0": [
+        {
+          "database": "imdb",
+          "delta_log_q95": 3.2696478535952105
+        },
+        {
+          "database": "stats",
+          "delta_log_q95": -0.004221005065703665
+        },
+        {
+          "database": "genome",
+          "delta_log_q95": 2.6877347080192147
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": 1.2949113334683737
+        }
+      ],
+      "K100": [
+        {
+          "database": "stats",
+          "delta_log_q95": -0.6481449553938026
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": 0.20912423793673085
+        }
+      ],
+      "K0_any_win": true,
+      "K0_macro_delta_log_q95": 1.8120182225042738
+    },
+    "SO-lambda1": {
+      "K0": [
+        {
+          "database": "imdb",
+          "delta_log_q95": 0.20464026766837184
+        },
+        {
+          "database": "stats",
+          "delta_log_q95": -0.06891075613922926
+        },
+        {
+          "database": "genome",
+          "delta_log_q95": -1.274060166926172
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": -0.15460524684741772
+        }
+      ],
+      "K100": [
+        {
+          "database": "stats",
+          "delta_log_q95": -0.3330839893669584
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": -0.19656148834440712
+        }
+      ],
+      "K0_any_win": true,
+      "K0_macro_delta_log_q95": -0.3232339755611118
+    },
+    "ERM-lambda0": {
+      "K0": [
+        {
+          "database": "imdb",
+          "delta_log_q95": 2.7263237584814393
+        },
+        {
+          "database": "stats",
+          "delta_log_q95": -0.3139821502312614
+        },
+        {
+          "database": "genome",
+          "delta_log_q95": 2.3464338366419186
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": 1.0344964259661698
+        }
+      ],
+      "K100": [
+        {
+          "database": "stats",
+          "delta_log_q95": -0.50453832318032
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": 0.22308006198847874
+        }
+      ],
+      "K0_any_win": true,
+      "K0_macro_delta_log_q95": 1.4483179677145666
+    },
+    "ERM-lambda1": {
+      "K0": [
+        {
+          "database": "imdb",
+          "delta_log_q95": 0.20943554260170405
+        },
+        {
+          "database": "stats",
+          "delta_log_q95": 0.023682856708812317
+        },
+        {
+          "database": "genome",
+          "delta_log_q95": -1.2655144569721584
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": -0.09612473363811525
+        }
+      ],
+      "K100": [
+        {
+          "database": "stats",
+          "delta_log_q95": -0.08509819067066449
+        },
+        {
+          "database": "ergastf1",
+          "delta_log_q95": 0.035057604687791954
+        }
+      ],
+      "K0_any_win": true,
+      "K0_macro_delta_log_q95": -0.2821301978249393
+    }
+  },
+  "target_databases_read": [
+    "imdb",
+    "stats",
+    "genome",
+    "ergastf1"
+  ],
+  "limitations": [
+    "\u76ee\u6807\u5e93\u66fe\u5728\u5386\u53f2\u5b9e\u9a8c\u4e2d\u89c2\u5bdf\uff0c\u672c\u8f6e\u4e3a\u63a2\u7d22\u6027\u8bc4\u4f30\u3002"
+  ]
+}

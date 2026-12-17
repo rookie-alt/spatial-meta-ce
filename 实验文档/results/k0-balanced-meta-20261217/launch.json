@@ -1,0 +1,864 @@
+{
+  "protocol": "k0-balanced-meta-training-v1",
+  "receipt_kind": "aggregate-training-completion",
+  "not_a_sequential-launcher_receipt": true,
+  "manifest_file": "manifest.json",
+  "manifest_sha256": "46533f0b8c3e4e8bd640aecca6373ac6d8d239446ce97d22026bde9fce628291",
+  "completed_batch_file": "parallel-batch-20261217-02.jsonl",
+  "batch_exit_file": "parallel-batch-20261217-02.exit",
+  "batch_exit": 0,
+  "batch_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "batch_finished": "2026-12-17T04:18:09+0800",
+  "previously_completed_arms": [
+    "42SO-lambda0",
+    "42SO-lambda1"
+  ],
+  "previous_arms_receipts_and_all_artifacts_individually_verified": true,
+  "expected_total_runs": 15,
+  "verified_total_runs": 15,
+  "expected_checkpoints": 45,
+  "verified_checkpoints": 45,
+  "target_databases_read": [],
+  "runs": [
+    {
+      "arm": "42SO-lambda0",
+      "seed": 42,
+      "initialization": "SO",
+      "lambda_before": 0,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "42SO-lambda0-2000.pt",
+          "sha256": "1223feeba06a7828ec8eea7f42cfc0313f355dccbd39ccc80b1a046e542901de",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "42SO-lambda0-2000.npz",
+          "sha256": "e1e0f67540da728d04aa2796d4c2f9bab6a5a51e27b0f21d1e546ac93257b7d7",
+          "size_bytes": 374414
+        },
+        {
+          "file": "42SO-lambda0-2000.json",
+          "sha256": "0e85d82bcff5a452520ad5e9e01e7034764a59a969fb609fc868b013592aacbe",
+          "size_bytes": 160
+        },
+        {
+          "file": "42SO-lambda0-3000.pt",
+          "sha256": "d889303facabea7f9c424d68ad93298b461c4350d63c2ea3e5cf1409a745bfe8",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "42SO-lambda0-3000.npz",
+          "sha256": "8e6da759234e050c822a710aab191345f9f6d1206410a5b705381fd1698ddd9e",
+          "size_bytes": 373979
+        },
+        {
+          "file": "42SO-lambda0-3000.json",
+          "sha256": "d98a20ebbaa61127098856a08de4a9c0595dd19451ba20b0adfaa6a0a03f28f8",
+          "size_bytes": 159
+        },
+        {
+          "file": "42SO-lambda0-4000.pt",
+          "sha256": "0624635c633e8690206bf516ab4c1e6b84c59957af8526a022ceded2e6c05509",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "42SO-lambda0-4000.npz",
+          "sha256": "660c592b545c228e8a4866934a12571a8653b91d2f3449a36534b3ce787b5a50",
+          "size_bytes": 374683
+        },
+        {
+          "file": "42SO-lambda0-4000.json",
+          "sha256": "31aec91a13dc73dfb0fd92f164f420b953b8246c4ad43f7a9579b3b7eb20f7b3",
+          "size_bytes": 159
+        }
+      ]
+    },
+    {
+      "arm": "42SO-lambda1",
+      "seed": 42,
+      "initialization": "SO",
+      "lambda_before": 1,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "42SO-lambda1-2000.pt",
+          "sha256": "2b30500fb8993b8db5eaa6271aef948ffcd5c1c23f1c7319e76aef7ad18bee2e",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "42SO-lambda1-2000.npz",
+          "sha256": "5f361c7e69961c4b8bb56ea33c761e174a187c6b44cd5e5dda7a07519ca40044",
+          "size_bytes": 373127
+        },
+        {
+          "file": "42SO-lambda1-2000.json",
+          "sha256": "07ac9a9bd124d4f4e1175d410863b4be2a1799dcaa62b97bc989679ce12644d0",
+          "size_bytes": 159
+        },
+        {
+          "file": "42SO-lambda1-3000.pt",
+          "sha256": "6e08b21e7a7e1d1586480d5f0433dafba57c0068b81a180393ca073a3190289b",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "42SO-lambda1-3000.npz",
+          "sha256": "7bb397052abd78ef79e4e89c3ae7d1a410fb4dffbe38e12f0d10317029972f5c",
+          "size_bytes": 373159
+        },
+        {
+          "file": "42SO-lambda1-3000.json",
+          "sha256": "bb8c7d3c3e36b8906d7978ced77760f2868ad61e8fd2ef2294f9500ae4232244",
+          "size_bytes": 159
+        },
+        {
+          "file": "42SO-lambda1-4000.pt",
+          "sha256": "5d86929e1298c2244367f63354891347bfe4c8b47cda56fe590cbd439e7c80d0",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "42SO-lambda1-4000.npz",
+          "sha256": "a8cbe29c0285e9ef500301674add12498d90d37316e1f9a663274a5365895358",
+          "size_bytes": 372739
+        },
+        {
+          "file": "42SO-lambda1-4000.json",
+          "sha256": "73fa2c3d42f038bd6a0840fbad18c14a7658539d2e4c07799b16a80a6953cd06",
+          "size_bytes": 159
+        }
+      ]
+    },
+    {
+      "arm": "42ERM-lambda0",
+      "seed": 42,
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "42ERM-lambda0-2000.pt",
+          "sha256": "2e8062987dd9ef76833abf9572575faede545694897cf6f322e62e0d9a8da4a7",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-lambda0-2000.npz",
+          "sha256": "19ea992349a89cc5929899c5eab46bcab9c612a947c29b474f25c288f018fcb5",
+          "size_bytes": 374779
+        },
+        {
+          "file": "42ERM-lambda0-2000.json",
+          "sha256": "c4bb60465091de9c1d11cdc407e9bd9ec252f8b81ab6eaf61e6154c8a906bf0e",
+          "size_bytes": 160
+        },
+        {
+          "file": "42ERM-lambda0-3000.pt",
+          "sha256": "95368f49169fd79534f8d0c81d3c19270aca34791d3489406dd5a02cec4276d9",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-lambda0-3000.npz",
+          "sha256": "8468af492cff0393d5525fe03a0f28d48f2e2a2f0a4e35731238d360b8d7f4d5",
+          "size_bytes": 375189
+        },
+        {
+          "file": "42ERM-lambda0-3000.json",
+          "sha256": "6395aa03561abdb1ae7945c25588a6c18947da4dcc7d62e90fd16b517f42d5ec",
+          "size_bytes": 159
+        },
+        {
+          "file": "42ERM-lambda0-4000.pt",
+          "sha256": "5ddcf266aebeeddab1b32fcbfa2a99bfe4897d87840d97393b2dcf4ace7928d2",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-lambda0-4000.npz",
+          "sha256": "55f6ea7ffb0d80dcc05d1372130b1fed3d56594cadfb1c80927352c7c092d6f0",
+          "size_bytes": 374861
+        },
+        {
+          "file": "42ERM-lambda0-4000.json",
+          "sha256": "b23fa672fd8aa1173f5b24c312e757d5586bd56f2e944158ee508db37b76cd11",
+          "size_bytes": 160
+        }
+      ]
+    },
+    {
+      "arm": "42ERM-lambda1",
+      "seed": 42,
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "42ERM-lambda1-2000.pt",
+          "sha256": "2191fcfe293524388de56bc5c18674c87c2df3964568f52eecfa3d340cd9bddc",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-lambda1-2000.npz",
+          "sha256": "c48b986b88348e5f4d63e93a2260d87b53fbd45f69293f79296cfa1da7cf51c4",
+          "size_bytes": 373194
+        },
+        {
+          "file": "42ERM-lambda1-2000.json",
+          "sha256": "e324507684373dda9ff0de030361a2c555f88ed40e45ce19d96b97a3160fce5a",
+          "size_bytes": 160
+        },
+        {
+          "file": "42ERM-lambda1-3000.pt",
+          "sha256": "6383a30e57e7f1f0179dfe0a07356a8d1f3a55386f672017c44bd886b23dbf44",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-lambda1-3000.npz",
+          "sha256": "24b81472c00a943d4a7d165d728c577bddfd68deb84da93d1fc9599234714b05",
+          "size_bytes": 373160
+        },
+        {
+          "file": "42ERM-lambda1-3000.json",
+          "sha256": "7c58cc3a8c39008596901bde646e24dd7a91e2699bd09b646fed6a34f9d54c25",
+          "size_bytes": 160
+        },
+        {
+          "file": "42ERM-lambda1-4000.pt",
+          "sha256": "ff2cb4349e5ef78beaa6b1413ddcc996c050726e21664a6243f2a91dae79da93",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-lambda1-4000.npz",
+          "sha256": "b5b0b95edd0e0f9567211b673e881f42820dcfa64498b5e99434477c60027d64",
+          "size_bytes": 373011
+        },
+        {
+          "file": "42ERM-lambda1-4000.json",
+          "sha256": "090b8f9a4498c09af0b10fdfe816d7e5a19d693a90bd2086ac2c264e3818606a",
+          "size_bytes": 160
+        }
+      ]
+    },
+    {
+      "arm": "43SO-lambda0",
+      "seed": 43,
+      "initialization": "SO",
+      "lambda_before": 0,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "43SO-lambda0-2000.pt",
+          "sha256": "7105a4b7fd0f29ee4851e442fa40538c17520ed4abe50ab03679ae99ff6d5b3c",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "43SO-lambda0-2000.npz",
+          "sha256": "9425fee8c4f5b08b75d80122ef977da256faeda6fb9fc9c04705305fa0e3e90f",
+          "size_bytes": 374091
+        },
+        {
+          "file": "43SO-lambda0-2000.json",
+          "sha256": "dc2d716c8f1069128742823e65a24a68d9c0bb5bdf71deae74071ab56a04c73d",
+          "size_bytes": 158
+        },
+        {
+          "file": "43SO-lambda0-3000.pt",
+          "sha256": "b5f7852110419d76af5f3f02f2cf9f50d27c4e9cb815750503a99fbb86c4bd69",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "43SO-lambda0-3000.npz",
+          "sha256": "aa0cda77a8905a43912805a2fc1e689c54f115c5b69a66646cdafb547c69b4e6",
+          "size_bytes": 373747
+        },
+        {
+          "file": "43SO-lambda0-3000.json",
+          "sha256": "5e8a3fac649d2edf883b2ccd159252660a252bcedc618f75992a65f68fd64e62",
+          "size_bytes": 158
+        },
+        {
+          "file": "43SO-lambda0-4000.pt",
+          "sha256": "f95e4914f49decb919bcdc1bae543eabb808d5bf14657ee6578efde2d320f478",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "43SO-lambda0-4000.npz",
+          "sha256": "15a431797e923999e8a4917bb00fba0b311191c28af0d7995af0df6ef1e21a1d",
+          "size_bytes": 373554
+        },
+        {
+          "file": "43SO-lambda0-4000.json",
+          "sha256": "43e60e27bc65892be81b097569c4907b6c9e03e94c2528f6a83f9eb4ec8d16ee",
+          "size_bytes": 158
+        }
+      ]
+    },
+    {
+      "arm": "43SO-lambda1",
+      "seed": 43,
+      "initialization": "SO",
+      "lambda_before": 1,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "43SO-lambda1-2000.pt",
+          "sha256": "80ef2fa9fc6ac08d46ca96cd81bf49db23ea50ff9aa5097261da6812a00ca240",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "43SO-lambda1-2000.npz",
+          "sha256": "9ffb9cc21c49efa00a58705651be34f43575f2d460148aa7242ee682b07deb52",
+          "size_bytes": 373184
+        },
+        {
+          "file": "43SO-lambda1-2000.json",
+          "sha256": "e4d9de6ee8c1b37011005d71f9a9b77d162f4d6c399a19a0bb7bf7d305077a29",
+          "size_bytes": 159
+        },
+        {
+          "file": "43SO-lambda1-3000.pt",
+          "sha256": "dcf7d4540dab880653a3941523eb2309e13837221f9f0b3607e4ae44b065388b",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "43SO-lambda1-3000.npz",
+          "sha256": "909536f6bd3a6dd3d5713c495917abb8aa3e6b5e898234efdfb895e9d16d881f",
+          "size_bytes": 373073
+        },
+        {
+          "file": "43SO-lambda1-3000.json",
+          "sha256": "63153f600e30bf60cd30276eb7a61f2ad47cd1bfa8df75626f8243c55f238d68",
+          "size_bytes": 159
+        },
+        {
+          "file": "43SO-lambda1-4000.pt",
+          "sha256": "de78da8edf5b3e948de97b8057257e02f5631056111a4dc4e54dc15edb1a6bd3",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "43SO-lambda1-4000.npz",
+          "sha256": "58a05ff64a38b7ba887916bca518e7581a92cad135b4f13486f4f831f4440bb7",
+          "size_bytes": 373290
+        },
+        {
+          "file": "43SO-lambda1-4000.json",
+          "sha256": "ccad052111988ff4440a6c50db3842e4eca2d5422791e1a2da240dd3cb71817e",
+          "size_bytes": 159
+        }
+      ]
+    },
+    {
+      "arm": "43ERM-lambda0",
+      "seed": 43,
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "43ERM-lambda0-2000.pt",
+          "sha256": "2f3896152d50ba5f7dc4301fa4388b5cfd3327385d44c5d49fe18799a4376d33",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-lambda0-2000.npz",
+          "sha256": "1c60c6649b6a1ba9ae5e128604ab8723226fae4b63d54eeddf8f8ac1122aaba3",
+          "size_bytes": 371337
+        },
+        {
+          "file": "43ERM-lambda0-2000.json",
+          "sha256": "d8acfb448f8fe23c0ba8cb7f8e2e367bd3969d6f65d8e4fe42516804f3d6bdaf",
+          "size_bytes": 159
+        },
+        {
+          "file": "43ERM-lambda0-3000.pt",
+          "sha256": "f19d1ff024d06a3ce1efd6f7741ab467b348319795909cad2eeeaeb260bcfd13",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-lambda0-3000.npz",
+          "sha256": "8dc6b2f6932afc497390c611bc6be1d9625cab73f03cedfdb2e76b62277a0ced",
+          "size_bytes": 371127
+        },
+        {
+          "file": "43ERM-lambda0-3000.json",
+          "sha256": "7ed803d85d0050cb8749c94e8e8014cf7a5ffdc9df2fc105cd56d68361461f8b",
+          "size_bytes": 156
+        },
+        {
+          "file": "43ERM-lambda0-4000.pt",
+          "sha256": "167f8bdfd225178e55d560a0ff0f96cc540e9be7cc9547b19e639db0850548b3",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-lambda0-4000.npz",
+          "sha256": "60e2e6c30ee3d6b3f30c8d2e87c205d90e22d903432eab1da8c3b488b72a5cdc",
+          "size_bytes": 371457
+        },
+        {
+          "file": "43ERM-lambda0-4000.json",
+          "sha256": "86e0b349f10ebef13b81a849298526f9102da89edbca5380af132eef73f88caf",
+          "size_bytes": 160
+        }
+      ]
+    },
+    {
+      "arm": "43ERM-lambda1",
+      "seed": 43,
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "43ERM-lambda1-2000.pt",
+          "sha256": "a71a76e39e5865a874bcd230d00c7c34043ecbe46a844842dcc7c10cdbc92e8b",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-lambda1-2000.npz",
+          "sha256": "d40459189bb124b1f2111d23946f3ceb09ec9d735ec32cd00e789a18d43c22aa",
+          "size_bytes": 373090
+        },
+        {
+          "file": "43ERM-lambda1-2000.json",
+          "sha256": "30b286178818749c25cad478c18449c502ae4a4d7e99ad8db556226ad01f762a",
+          "size_bytes": 160
+        },
+        {
+          "file": "43ERM-lambda1-3000.pt",
+          "sha256": "b7c3e0864bc4fd3f7773cd168fab20ba9cd36feba465cd57a27f92e06cd5d344",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-lambda1-3000.npz",
+          "sha256": "df9b6f3cb99c55520afdffd9bef2f43838692a4e1e6480a33cdb15b4c09ae6a1",
+          "size_bytes": 373232
+        },
+        {
+          "file": "43ERM-lambda1-3000.json",
+          "sha256": "ceb9efd0447bef4d7fd9014d0e80a2783ed7fb7bd8cc0b5ac6cd6d5166893b70",
+          "size_bytes": 160
+        },
+        {
+          "file": "43ERM-lambda1-4000.pt",
+          "sha256": "e00a8155456251b5baae04297d8c9c42c7e8e934111378b6cd437a7e7d54c1d7",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-lambda1-4000.npz",
+          "sha256": "4bc15586c7a2b2a0761f43cfdb2534df5fb398fdd7b8ce4f5e9c0cd1e0f7d1ed",
+          "size_bytes": 373321
+        },
+        {
+          "file": "43ERM-lambda1-4000.json",
+          "sha256": "9ec7e7c602727806b53f9790751719889bb75cfec57e022f8d9944c35dc4c4f9",
+          "size_bytes": 160
+        }
+      ]
+    },
+    {
+      "arm": "44SO-lambda0",
+      "seed": 44,
+      "initialization": "SO",
+      "lambda_before": 0,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "44SO-lambda0-2000.pt",
+          "sha256": "49a2018666eb1a7e067e7d7f2b6ca83a82c69757b368bd19e7e14013a48d8393",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "44SO-lambda0-2000.npz",
+          "sha256": "160a26e5acf3044432b4ffffe1467a1b54b579bd8538d66a307d7c563af4f4d1",
+          "size_bytes": 371406
+        },
+        {
+          "file": "44SO-lambda0-2000.json",
+          "sha256": "6c05970f3a831f80ebc7d5b3581f5225f928c3146b6d0898a54fb3e011c5bf35",
+          "size_bytes": 159
+        },
+        {
+          "file": "44SO-lambda0-3000.pt",
+          "sha256": "2a2556c1a5aede53319be89fa5da1f209113f4d14fe6f921b17a21c7e572c1c6",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "44SO-lambda0-3000.npz",
+          "sha256": "78854c9cb97de3b3621c8d10f7182f087d55c3982b385b9c8b9a0d6a1d83fbf4",
+          "size_bytes": 374234
+        },
+        {
+          "file": "44SO-lambda0-3000.json",
+          "sha256": "876fd9875c4e72ea7e72092c05567d7253ed42437d0bff0c779308363aaa1e71",
+          "size_bytes": 158
+        },
+        {
+          "file": "44SO-lambda0-4000.pt",
+          "sha256": "842c45d33956f10d76ee8ffb1e60984dd64f9148e43ab8e5f42b1b3ccf7e9f6c",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "44SO-lambda0-4000.npz",
+          "sha256": "dd0e492ac7a05dcdfe3350262f61d1b23de85b44f7a7c6a94ec556237a5c9044",
+          "size_bytes": 371389
+        },
+        {
+          "file": "44SO-lambda0-4000.json",
+          "sha256": "f9e23beccb1fffcac7b8bd3e5b6eb6ace308cb96a97740ab1d128fe7ec57c8df",
+          "size_bytes": 159
+        }
+      ]
+    },
+    {
+      "arm": "44SO-lambda1",
+      "seed": 44,
+      "initialization": "SO",
+      "lambda_before": 1,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "44SO-lambda1-2000.pt",
+          "sha256": "13ebd03421b4baf1128fe025dfdb11d9edb771a86a6820d34d26bd6b78327eea",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "44SO-lambda1-2000.npz",
+          "sha256": "4eb21f7adf384e7d1006050e4404a8c459692ca36a25488fed0b7f15917a6c10",
+          "size_bytes": 373330
+        },
+        {
+          "file": "44SO-lambda1-2000.json",
+          "sha256": "12fe08d5d1167540cdcadf7910bfb55d6430bce5610926cabc685b6a3d302571",
+          "size_bytes": 160
+        },
+        {
+          "file": "44SO-lambda1-3000.pt",
+          "sha256": "90ec1c04870f37a946adc07bdc5fc2b5f426af1532d48e8886cff74095917662",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "44SO-lambda1-3000.npz",
+          "sha256": "4ec32d55da6b8a9d95bfd15c07566c4d76ecf79b9037000030d60dd0dd854540",
+          "size_bytes": 373601
+        },
+        {
+          "file": "44SO-lambda1-3000.json",
+          "sha256": "760cf50633f84dc9f64befceb7205ef794562ce6e0139021a70a5300522f27f8",
+          "size_bytes": 159
+        },
+        {
+          "file": "44SO-lambda1-4000.pt",
+          "sha256": "8e0334f7c6336ff8025490efd4595bd9fc33e463b8894a225f90a1760fef6566",
+          "size_bytes": 3747898
+        },
+        {
+          "file": "44SO-lambda1-4000.npz",
+          "sha256": "310e8658a0ecf771087b53100bd220bd2dff4a75798b5b8585bf8bc936c2b887",
+          "size_bytes": 373349
+        },
+        {
+          "file": "44SO-lambda1-4000.json",
+          "sha256": "9aa54bd070a0611a466df3c6cbbd26fdf1184cc917b3193eecf7e0ad86bb2775",
+          "size_bytes": 159
+        }
+      ]
+    },
+    {
+      "arm": "44ERM-lambda0",
+      "seed": 44,
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "44ERM-lambda0-2000.pt",
+          "sha256": "a299d305956b20c0bf6426b6dfcade88ec569a5937be172dcfd4f350d983c952",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-lambda0-2000.npz",
+          "sha256": "44e1e1a63a3cbf6bfad4572711c1b1ec25f8e493a581236e94f58ce509e832a1",
+          "size_bytes": 373247
+        },
+        {
+          "file": "44ERM-lambda0-2000.json",
+          "sha256": "563f3118768887f86d5c3085f7a1c6675ccfb1330ce8d45f7bf02e76db8f1cf1",
+          "size_bytes": 161
+        },
+        {
+          "file": "44ERM-lambda0-3000.pt",
+          "sha256": "48549e4d01a0d67c0c489b2dbc0d5f08d464b0104dbcfb1228159b1e5f0381ee",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-lambda0-3000.npz",
+          "sha256": "b8d0d925702ee91c4c67cf3e5351b44069c6c295c2e8cebfc2fdecd6a9f8a474",
+          "size_bytes": 374938
+        },
+        {
+          "file": "44ERM-lambda0-3000.json",
+          "sha256": "2acd45113ab3ff3b3e051feac36331f34f4612155546cc4a5ac33c5031808a6c",
+          "size_bytes": 160
+        },
+        {
+          "file": "44ERM-lambda0-4000.pt",
+          "sha256": "ea69aeb8075c46dea27e01c69a965a4f7fe7289f641c47aabfc4de0497361e8b",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-lambda0-4000.npz",
+          "sha256": "8b646b100e24127977918f88ea030cf89bdf14442fb79c301e586db6ee671a66",
+          "size_bytes": 374854
+        },
+        {
+          "file": "44ERM-lambda0-4000.json",
+          "sha256": "65c9073ee9318927d88b70f6bf456cf37594d8880b5a69fa49554459b1091246",
+          "size_bytes": 160
+        }
+      ]
+    },
+    {
+      "arm": "44ERM-lambda1",
+      "seed": 44,
+      "initialization": "ERM",
+      "lambda_before": 1,
+      "erm_control": false,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "44ERM-lambda1-2000.pt",
+          "sha256": "4cbf24551051a16e71fe342360a29ad761614d5f6462ee5a900ce55af7ddda3d",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-lambda1-2000.npz",
+          "sha256": "5a4d551f6ae93c1062ba2ed9acaa6586008c1d6ac7088f4e5720c15c33bae2e3",
+          "size_bytes": 373483
+        },
+        {
+          "file": "44ERM-lambda1-2000.json",
+          "sha256": "d58fbf6ac3e4fb0d187e3fbb0d5b4dc4d05987eb52955c0971d8ce6340afa047",
+          "size_bytes": 161
+        },
+        {
+          "file": "44ERM-lambda1-3000.pt",
+          "sha256": "ecdb445696494131b2e13fdd7c82db8ef25512a25ee2faa744f1aa32e1698f1e",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-lambda1-3000.npz",
+          "sha256": "0ba44ae1e0ce99965c45c6e71a6201258d9117095ac9771ecdb7d068dfad1218",
+          "size_bytes": 373672
+        },
+        {
+          "file": "44ERM-lambda1-3000.json",
+          "sha256": "5bf7da6be7c69854567af88d2ae079265ae644e38e297e1e990e37b6f2c8f827",
+          "size_bytes": 160
+        },
+        {
+          "file": "44ERM-lambda1-4000.pt",
+          "sha256": "b130847912d84d8d2722cdd35dc079395743a3a56a57b0ab17d6b8cd6988ee06",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-lambda1-4000.npz",
+          "sha256": "2ee3d3e90aec13a0d5fe42aedcc3a38ead06b746678d4bf95b2cd2fddc06be7a",
+          "size_bytes": 373648
+        },
+        {
+          "file": "44ERM-lambda1-4000.json",
+          "sha256": "a25c3e7693369f17013296be1bd79d4d315eaba7231324972ed578734ea5206c",
+          "size_bytes": 160
+        }
+      ]
+    },
+    {
+      "arm": "42ERM-control",
+      "seed": 42,
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "erm_control": true,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "42ERM-control-2000.pt",
+          "sha256": "427fcf5d98b698bf65e5e6b786e6935d88e70345d4f4fe4472bc5ba8a5a3e256",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-control-2000.npz",
+          "sha256": "089d28ef793ecd25740387be3a1f4ba57cf5dd10f7980d7b76b5400fc473340a",
+          "size_bytes": 373230
+        },
+        {
+          "file": "42ERM-control-2000.json",
+          "sha256": "6ccdb11591e44816d27a8c4899dd19723893441acb37499a383d02e92802274c",
+          "size_bytes": 159
+        },
+        {
+          "file": "42ERM-control-3000.pt",
+          "sha256": "8e73de77e05f61f43026edccf81ef86d35524adaf8134bb0a17e08f7f79fc9e9",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-control-3000.npz",
+          "sha256": "e591a5c8b1c9054d3d6e913d552af7300e411dfa7145f13a202c94fa3f49ad68",
+          "size_bytes": 373289
+        },
+        {
+          "file": "42ERM-control-3000.json",
+          "sha256": "6ace8cd76638ebc299120f14f7ed5a87f9cccb0427bce31fa4e386846e9dd033",
+          "size_bytes": 161
+        },
+        {
+          "file": "42ERM-control-4000.pt",
+          "sha256": "59ec34dc389e5dcd511ac68e066697c4bbd7d742a8912be96b859cdc050567e3",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "42ERM-control-4000.npz",
+          "sha256": "2c3326ac16cc959c84c8fab6c0fb92b907496108bd3b1958aae660bbcefdbc2f",
+          "size_bytes": 373312
+        },
+        {
+          "file": "42ERM-control-4000.json",
+          "sha256": "5cfd91e3d8e5af5b68220f3ca125523905a4d9e8315735f937b0e6441bfe27a9",
+          "size_bytes": 161
+        }
+      ]
+    },
+    {
+      "arm": "43ERM-control",
+      "seed": 43,
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "erm_control": true,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "43ERM-control-2000.pt",
+          "sha256": "b4f61cf8376fe79c781639dcf7e59da50e2ce7b10d4b8af9114b6f850dc27f80",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-control-2000.npz",
+          "sha256": "00bd37729f7e8ba176c8316b61ef818f9ab3afd1d7d4be0e255775bb02226b52",
+          "size_bytes": 373341
+        },
+        {
+          "file": "43ERM-control-2000.json",
+          "sha256": "8644d8bb9cf7089a083f8421914429f122ea3d4c9b5a22c9514849bb58ff0cd7",
+          "size_bytes": 160
+        },
+        {
+          "file": "43ERM-control-3000.pt",
+          "sha256": "4ffa7e57926796b4e16856bc8d0009ec020b598965adfc69bb20ea5f1f1cb143",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-control-3000.npz",
+          "sha256": "71674d8a47641a9e5eadb42ea1f8668cdb10861cb204deda51276b607958367d",
+          "size_bytes": 373407
+        },
+        {
+          "file": "43ERM-control-3000.json",
+          "sha256": "91c8fc40333c02f2e975f679cd284c82689fd11ea1691a166fc9343fdf275854",
+          "size_bytes": 161
+        },
+        {
+          "file": "43ERM-control-4000.pt",
+          "sha256": "dcf449bffa092387facd0879349c54eedc9444f484c6f5ce524034a13bba7e8f",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "43ERM-control-4000.npz",
+          "sha256": "02d09c79cd70cf6e060b09ea64b2d01cc6dff123c343e36296514539c5868246",
+          "size_bytes": 373515
+        },
+        {
+          "file": "43ERM-control-4000.json",
+          "sha256": "22c5418b83e42ce8e30bcea4b7333c345636cdd3117a93269c62c7c0864abf81",
+          "size_bytes": 161
+        }
+      ]
+    },
+    {
+      "arm": "44ERM-control",
+      "seed": 44,
+      "initialization": "ERM",
+      "lambda_before": 0,
+      "erm_control": true,
+      "run_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "launcher_exit_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "outputs": [
+        {
+          "file": "44ERM-control-2000.pt",
+          "sha256": "81ac52faf1c31b9ba26bd78c297e641243e320a6be840327b8e7d8c1f5204f20",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-control-2000.npz",
+          "sha256": "178aeea22046955d84ac27463572a8f0737dca8531b942d665bca14c90119b34",
+          "size_bytes": 373542
+        },
+        {
+          "file": "44ERM-control-2000.json",
+          "sha256": "7e9785b5eff2cbb551c3c59b4dde75df68c21946af138f6af332fba4fbbcb108",
+          "size_bytes": 160
+        },
+        {
+          "file": "44ERM-control-3000.pt",
+          "sha256": "c6da2661b096d4d2a713a758d97c4d07a2e34de863141287da6abe1c99c3d2cd",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-control-3000.npz",
+          "sha256": "dede9490dde3bbd588dd187384acb03313423596b6ce1ab7dadde815619e7038",
+          "size_bytes": 373560
+        },
+        {
+          "file": "44ERM-control-3000.json",
+          "sha256": "8b491efdedcf750792b360690bbc5cdd7e0298334063414b3fa04fa2a0b14889",
+          "size_bytes": 161
+        },
+        {
+          "file": "44ERM-control-4000.pt",
+          "sha256": "57819b8e78cd5a44fea9928ade8d3c9f1e7c2aa557741b65e950b0643dc64543",
+          "size_bytes": 3748626
+        },
+        {
+          "file": "44ERM-control-4000.npz",
+          "sha256": "09302bb5f235184f66a927fd444781e78bbe164045f33e25c3ff7df7f8dc3eb2",
+          "size_bytes": 373470
+        },
+        {
+          "file": "44ERM-control-4000.json",
+          "sha256": "d7ad7a701bfe73ac000dd547aaf638671c5574562829030a839e9fa31125e629",
+          "size_bytes": 160
+        }
+      ]
+    }
+  ]
+}

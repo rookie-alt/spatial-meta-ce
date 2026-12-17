@@ -1,0 +1,34 @@
+{
+  "selection_file": "selection.json",
+  "selection_sha256": "3ff49c99520eefeedf1717feb20f57f68a22a61b019c8997f1cad0c2ec6a8b4f",
+  "selection_use": "source-validation-only",
+  "target_databases_read": [],
+  "selected_meta": {
+    "initialization": "SO",
+    "lambda_before": 1,
+    "seed": 42,
+    "step": 3000,
+    "checkpoint": "42SO-lambda1-3000.pt",
+    "checkpoint_sha256": "6e08b21e7a7e1d1586480d5f0433dafba57c0068b81a180393ca073a3190289b",
+    "macro_log_q95": 2.716456870237986,
+    "database_log_q95": {
+      "chembl": 4.10141909122467,
+      "legalacts": 2.323168694972992,
+      "telstra": 1.7247828245162964
+    }
+  },
+  "selected_erm": {
+    "initialization": "ERM",
+    "seed": 44,
+    "step": 3000,
+    "checkpoint": "44ERM-control-3000.pt",
+    "checkpoint_sha256": "c6da2661b096d4d2a713a758d97c4d07a2e34de863141287da6abe1c99c3d2cd",
+    "macro_log_q95": 2.822047015031179,
+    "database_log_q95": {
+      "chembl": 4.119928777217865,
+      "legalacts": 2.3781611919403076,
+      "telstra": 1.9680510759353638
+    }
+  },
+  "independent_source_audit": "passed for 36 meta and 9 ERM candidates, including every per-database score, checkpoint and prediction hash"
+}
