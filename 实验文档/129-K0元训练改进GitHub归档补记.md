@@ -13,7 +13,7 @@
 | 源选择与目标审计 JSON | [`实验文档/results/k0-balanced-meta-20261217/`](results/k0-balanced-meta-20261217/) |
 | 代码包说明 | [`scripts/k0_balanced_meta_20261216/README.md`](../scripts/k0_balanced_meta_20261216/README.md) |
 
-结果报告的逐查询 CSV、目标 plan 和 P4 历史报告链接来自原实验目录。对应大文件及 P4 先前报告没有纳入本次 Git 提交。仓库内应以表格结果、协议、精简 selection/audit JSON 和本文件的链接映射为准。
+结果报告中的 PRICE 同人口逐查询对照、K0/K100 全行预测及大型 `target_plan.json` 保存在本地/服务器评估目录，本次没有提交到 GitHub。仓库内以结果表、冻结协议和 17 份精简证据为准。
 
 ## 本次归档提交
 
@@ -21,11 +21,12 @@
 |---|---|---|
 | 源码归档 | `228b64c3cdc17532116bec3d849bfef757c58bcd` | 14 个脚本、测试、manifest 与协议文件。逐文件 SHA256 和 Git blob SHA1 已回读核对。 |
 | 精简证据 | `1fbf0ceabfec717ad63a764dd75e164604b99552` | 17 份 selection/audit/运行回执与恢复记录文件。逐文件 Git blob SHA1 已回读核对。 |
-| 报告与主协议 | `0911108d963e921740df6a70634554fca190a4f1` | K0 完整目标结果表和执行协议。 |
+| 报告与主协议 | `0911108d963e921740df6a70634554fca190a4f1` | K0 完整目标结果表和实验协议。 |
 | 归档说明 | `53dbe70c69cbf50fd62916304ab4352ce7c91c16` | 说明代码与证据的发布边界及限制。 |
 | 路径与状态更正 | `bf63a6c47d4235c9a5dc6202fcd95013981f84e5` | 修复 README 相对链接并更新报告与索引位置。 |
 | 报告文字修正 | `ed782a4badad97d986e3566e1e0dbc3be85354f1` | 更正 ERM-lambda1 的 K0 胜 ERM-control 库数为 2/4。 |
 | 报告发布状态 | `f0e9bf2edb639f4d83719ae12edddb842a742a07` | 更新报告为 GitHub 已归档。 |
+| 报告路径和最终测试记录 | `2f90b22c97d82894da404df1b862671c9c25b29a` | 修正仓库内报告链接，记录 server68 最终 30 项测试结果。 |
 
 ## 结果摘要
 
