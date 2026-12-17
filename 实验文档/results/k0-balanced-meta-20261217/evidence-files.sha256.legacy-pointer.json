@@ -1,0 +1,5 @@
+{
+  "file": "evidence-files.sha256",
+  "sha256": "0887dee392fc1345dc3d35b92779b0d64c29290f1c9ca23b1f900efcc1d9fc4a",
+  "note": "Legacy server evidence snapshot includes files intentionally omitted from Git. Do not use as the current Git evidence inventory."
+}
