@@ -1,0 +1,21 @@
+{
+  "protocol": "k0-balanced-meta-training-v1",
+  "selection_use": "source-validation-only",
+  "target_databases_read": [],
+  "p2_inputs_sha256": "79f5c3e61059146a23b5bd6c8661aa60f154c27ea7631ab484c1ce32df7c6cd2",
+  "files": {
+    "audit.py": "20470c23f6fa716d81c63a3ded239f64ec2533888772d04cf6802994ea14d5de",
+    "evaluate_target.py": "5ff5ff58c692ab423bd0425833279959a5e5ac4a673d544a456196c3dec8e83b",
+    "select_source.py": "5fb0a69334bbebd32752abcf2d52444cfebe9d43611604e343f85c845af42b41",
+    "launch_batch.sh": "dbc1e72ec8cc4d18959744e8f6b89305a3292b9d061e0b5bd6def3deb7b4814b",
+    "train.py": "c1916df2f69dcedcfd6f2bd1eef0f31e1b20b8b45e052d082cc2e4cedda45055",
+    "test_train.py": "1fdc7800434adbb400a9d1180e15c221b3d362ca7719be1c0a80f2c4a6270a1a",
+    "test_target_protocol.py": "ffb5ee1ad1ef2e13f4a185616c39a5e7016149a34aab742e329364e0b35156d0",
+    "test_launch_parallel.py": "5ea2636ac5a7300068ba6bc1c2a16b76baebdd8ab20ed60b076b85d436efd8fd",
+    "launch.sh": "146e6b7c4de78db39b25c6e763898e0652821508158fd830d1d29ad348fdd169",
+    "launch_parallel.py": "ebe4d879078e021cd70b0762ecfc9da862695d18f45470faea599105d14fee12",
+    "test_audit.py": "878f46509080e918c75125cc6afe75eecb47087ce649a5afc397e7ce8cc70b1b",
+    "protocol.md": "39a85a7ad3486dd4dc287348dc6170ce248e716375cf726aa8dbdb5e5904d842",
+    "test_select_source.py": "db9af77eacdc9a8ef86fb49b86339301fc463ffd4030c1d4ca007b7da2f50790"
+  }
+}
