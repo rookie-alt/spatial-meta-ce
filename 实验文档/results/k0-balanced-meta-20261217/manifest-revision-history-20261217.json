@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-12-17T00:55:00+08:00",
+  "note": "The pre-recovery manifest file was accidentally overwritten during recovery. This reconstructed inventory records its exact field values and per-file digests from the initial terminal read. Its serialized SHA256 is not asserted to equal the lost original byte-for-byte file hash.",
+  "reconstructed_manifest_file": "manifest-initial-reconstructed-20261217.json",
+  "reconstructed_manifest_sha256": "4a1f7a8eebfa86498e7696abb2b0e01216facf65ef81a4af394af2ebc7543f4b",
+  "recovery_manifest_file": "manifest-recovery-20261217-02.json",
+  "recovery_manifest_sha256": "46533f0b8c3e4e8bd640aecca6373ac6d8d239446ce97d22026bde9fce628291",
+  "source_code_changed_for_recovery": [
+    "launch_parallel.py",
+    "test_launch_parallel.py"
+  ],
+  "training_model_and_data_inputs_changed": false
+}

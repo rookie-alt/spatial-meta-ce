@@ -1,0 +1,15 @@
+{
+  "attempt": 2,
+  "batch_reservation": "parallel-batch-20261217-02.jsonl",
+  "supervisor_pid": 3359287,
+  "outcome": "running",
+  "manifest_sha256": "46533f0b8c3e4e8bd640aecca6373ac6d8d239446ce97d22026bde9fce628291",
+  "recovered_trainer": {
+    "pid": 3335618,
+    "arm": "42ERM-lambda0"
+  },
+  "source_run_artifacts_preserved": true,
+  "scheduler_limit_configured": 6,
+  "observed_concurrent_trainers_at_2026_12_17_00_54": 7,
+  "deviation": "The thread pool submits six fresh runs before the adopted-run waiter. Its work queue therefore allows the six new processes plus the adopted process to overlap. Do not restart the supervisor while these jobs run."
+}

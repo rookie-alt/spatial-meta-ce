@@ -1,0 +1,35 @@
+test_accepts_disjoint_population_and_complete_adaptation (test_audit.K100AuditTests.test_accepts_disjoint_population_and_complete_adaptation) ... ok
+test_rejects_incomplete_adaptation (test_audit.K100AuditTests.test_rejects_incomplete_adaptation) ... ok
+test_rejects_support_hash_in_held_out_population (test_audit.K100AuditTests.test_rejects_support_hash_in_held_out_population) ... ok
+test_active_adopted_run_reserves_one_worker_from_fresh_jobs (test_launch_parallel.PendingJobTests.test_active_adopted_run_reserves_one_worker_from_fresh_jobs) ... ok
+test_batch_path_skips_existing_attempt_records (test_launch_parallel.PendingJobTests.test_batch_path_skips_existing_attempt_records) ... ok
+test_completed_run_can_be_reconciled_after_process_verification_race (test_launch_parallel.PendingJobTests.test_completed_run_can_be_reconciled_after_process_verification_race) ... ok
+test_does_not_adopt_log_without_verified_active_process (test_launch_parallel.PendingJobTests.test_does_not_adopt_log_without_verified_active_process) ... ok
+test_pending_jobs_start_while_adopted_run_is_still_active (test_launch_parallel.PendingJobTests.test_pending_jobs_start_while_adopted_run_is_still_active) ... ok
+test_process_stat_reports_disappeared_process_as_exited (test_launch_parallel.PendingJobTests.test_process_stat_reports_disappeared_process_as_exited) ... ok
+test_records_successful_adopted_run_after_outputs_exist (test_launch_parallel.PendingJobTests.test_records_successful_adopted_run_after_outputs_exist) ... ok
+test_records_successful_adopted_run_after_process_has_exited (test_launch_parallel.PendingJobTests.test_records_successful_adopted_run_after_process_has_exited) ... ok
+test_rejects_active_runs_above_parallel_limit (test_launch_parallel.PendingJobTests.test_rejects_active_runs_above_parallel_limit) ... ok
+test_rejects_failed_or_inconsistent_receipts (test_launch_parallel.PendingJobTests.test_rejects_failed_or_inconsistent_receipts) ... ok
+test_rejects_outputs_without_success_receipts (test_launch_parallel.PendingJobTests.test_rejects_outputs_without_success_receipts) ... ok
+test_returns_all_jobs_when_output_is_empty (test_launch_parallel.PendingJobTests.test_returns_all_jobs_when_output_is_empty) ... ok
+test_skips_explicitly_adopted_running_run (test_launch_parallel.PendingJobTests.test_skips_explicitly_adopted_running_run) ... ok
+test_skips_successfully_receipted_run (test_launch_parallel.PendingJobTests.test_skips_successfully_receipted_run) ... ok
+test_verified_active_run_can_have_completion_receipt_without_launcher_receipt (test_launch_parallel.PendingJobTests.test_verified_active_run_can_have_completion_receipt_without_launcher_receipt) ... ok
+test_complete_candidate_files_are_accepted_for_selection (test_select_source.CandidateInventoryTests.test_complete_candidate_files_are_accepted_for_selection) ... ok
+test_existing_selection_is_never_overwritten (test_select_source.CandidateInventoryTests.test_existing_selection_is_never_overwritten) ... ok
+test_incomplete_candidate_files_are_rejected (test_select_source.CandidateInventoryTests.test_incomplete_candidate_files_are_rejected) ... ok
+test_accepts_bound_disjoint_support_population (test_target_protocol.TargetProtocolTests.test_accepts_bound_disjoint_support_population) ... ok
+test_rejects_changed_bound_spec_file (test_target_protocol.TargetProtocolTests.test_rejects_changed_bound_spec_file) ... ok
+test_rejects_support_hash_in_heldout (test_target_protocol.TargetProtocolTests.test_rejects_support_hash_in_heldout) ... ok
+test_rejects_support_identity_mismatch (test_target_protocol.TargetProtocolTests.test_rejects_support_identity_mismatch) ... ok
+test_before_loss_does_not_mutate_input (test_train.CombinedObjectiveTests.test_before_loss_does_not_mutate_input) ... ok
+test_lambda_zero_matches_adapted_gradient (test_train.CombinedObjectiveTests.test_lambda_zero_matches_adapted_gradient) ... ok
+test_real_runner_lambda0_gradients_match_direct_after (test_train.CombinedObjectiveTests.test_real_runner_lambda0_gradients_match_direct_after) ... ok
+test_rejects_invalid_weight (test_train.CombinedObjectiveTests.test_rejects_invalid_weight) ... ok
+test_weighted_gradient_matches_direct_sum (test_train.CombinedObjectiveTests.test_weighted_gradient_matches_direct_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 151.671s
+
+OK

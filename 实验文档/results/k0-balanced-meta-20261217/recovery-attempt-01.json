@@ -1,0 +1,16 @@
+{
+  "attempt": 1,
+  "batch_reservation": "parallel-batch-20261217.jsonl",
+  "supervisor_pid": 3358475,
+  "outcome": "failed-before-new-job-submission",
+  "exception": "RuntimeError: Existing partial, failed, or inconsistent run 42ERM-lambda0",
+  "cause": "A verified active trainer had written its successful run .exit and artifacts, but had no scheduler .launcher.exit yet. The inventory checked receipts before honoring the active process.",
+  "preexisting_active_trainer": {
+    "pid": 3335618,
+    "arm": "42ERM-lambda0",
+    "cwd": "/home/liushuaixi/weilin/k0-balanced-meta-20261216"
+  },
+  "training_process_terminated": false,
+  "batch_record_retained": true,
+  "timestamp_source": "host wall-clock output captured during recovery, approximately 2026-12-17 00:41 Asia/Shanghai"
+}
